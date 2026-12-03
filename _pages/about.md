@@ -169,7 +169,7 @@ Reviews how machine learning can guide nanoparticle synthesis and formulation, a
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/projects/dxtalker.png' alt="Fig. 1 DXTalker" width="100%"><div class="badge">Submitted to AAAI</div></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/projects/dxtalker.png' alt="Fig. 1 DXTalker" width="100%"><div class="badge">Accepted by AAAI</div></div></div>
 <div class='paper-box-text' markdown="1">
 
 **DXTalker: Factorizing Speech-Driven 3D Facial Animation via Articulatory Prototypes and Personalized Dynamics**
